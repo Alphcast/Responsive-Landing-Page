@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Etech – Responsive Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#A855F7',
+            secondary: '#EC4899'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+    <h1 class="text-2xl font-bold text-primary">Etech.</h1>
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="#" class="hover:text-primary">Courses</a>
+      <a href="#" class="hover:text-primary">Teachers</a>
+      <a href="#" class="hover:text-primary">Offers</a>
+      <a href="#" class="hover:text-primary">Contact</a>
+    </nav>
+    <div class="flex gap-3">
+      <button class="text-sm">Sign In</button>
+      <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm">Free Trial</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="bg-gradient-to-r from-purple-100 to-pink-100">
+  <div class="max-w-7xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h2 class="text-4xl font-bold leading-tight">Develop your skills in a new and unique way</h2>
+      <p class="mt-4 text-gray-600">Explore a transformative approach to skill development on our online learning platform.</p>
+      <div class="mt-6 flex gap-4">
+        <button class="bg-primary text-white px-6 py-3 rounded-lg">Enroll Now</button>
+        <button class="border border-primary text-primary px-6 py-3 rounded-lg">Watch Demo</button>
+      </div>
+    </div>
+    <div class="relative">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" class="rounded-3xl shadow-lg" />
+      <span class="absolute top-6 left-6 bg-white px-4 py-2 rounded-xl shadow text-sm">50+ Online Courses</span>
+      <span class="absolute bottom-6 right-6 bg-white px-4 py-2 rounded-xl shadow text-sm">10k+ Students</span>
+    </div>
+  </div>
+</section>
+
+<!-- Search -->
+<section class="py-12">
+  <div class="max-w-3xl mx-auto px-4 text-center">
+    <h3 class="text-2xl font-semibold mb-4">Search Courses</h3>
+    <div class="flex">
+      <input id="searchInput" type="text" placeholder="Search over 50+ courses" class="w-full border rounded-l-lg px-4 py-3" />
+      <button onclick="searchCourse()" class="bg-primary text-white px-6 rounded-r-lg">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" class="rounded-3xl" />
+    <div>
+      <h3 class="text-3xl font-bold mb-6">Benefits From Our Online Learning</h3>
+      <ul class="space-y-4">
+        <li class="flex gap-3"><span class="text-primary">✔</span> Online Degrees</li>
+        <li class="flex gap-3"><span class="text-primary">✔</span> Short Courses</li>
+        <li class="flex gap-3"><span class="text-primary">✔</span> Training From Experts</li>
+        <li class="flex gap-3"><span class="text-primary">✔</span> 1.5k+ Video Courses</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Courses -->
+<section class="py-16 bg-gradient-to-r from-purple-100 to-pink-100">
+  <div class="max-w-7xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10">Our Popular Courses</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-5 rounded-2xl shadow">
+        <img class="rounded-xl mb-4" src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f" />
+        <h4 class="font-semibold">Web Design & Development</h4>
+        <p class="text-primary font-bold mt-2">$560.00</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl shadow">
+        <img class="rounded-xl mb-4" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" />
+        <h4 class="font-semibold">Wireframing & Prototyping</h4>
+        <p class="text-primary font-bold mt-2">$160.00</p>
+      </div>
+      <div class="bg-white p-5 rounded-2xl shadow">
+        <img class="rounded-xl mb-4" src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72" />
+        <h4 class="font-semibold">Python For Data Science</h4>
+        <p class="text-primary font-bold mt-2">$432.00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Instructor -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h3 class="text-3xl font-bold">Become An Instructor</h3>
+      <p class="mt-4 text-gray-600">Join our global instructor community and share your expertise.</p>
+      <button class="mt-6 bg-primary text-white px-6 py-3 rounded-lg">Become an Instructor</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643" class="rounded-3xl" />
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-16 bg-gradient-to-r from-purple-100 to-pink-100">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-8">Student's Testimonials</h3>
+    <div id="testimonial" class="bg-white p-8 rounded-2xl shadow">
+      <p class="italic">"This platform transformed my career. The courses are well structured and practical."</p>
+      <h4 class="mt-4 font-semibold">– Alex Rodriguez</h4>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-8 text-center">
+  <p>© 2026 Etech. All rights reserved.</p>
+</footer>
+
+<script>
+  function searchCourse() {
+    const value = document.getElementById('searchInput').value
+    alert('Searching for: ' + value)
+  }
+</script>
+
+</body>
+</html>
